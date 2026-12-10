@@ -1,0 +1,417 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  background: #fbfaff;
+  font-family: "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+/* LEFT SECTION */
+
+.register-left {
+  width: 53%;
+  min-height: 100vh;
+  padding: 45px 55px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background: #fbfaff;
+}
+
+/* BRAND */
+
+.register-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.register-brand-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #514fc3, #7771e0);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 43px;
+  box-shadow: 0 8px 20px rgba(91, 83, 190, 0.2);
+}
+
+.register-brand h1 {
+  color: #5148a9;
+  font-size: 36px;
+  font-weight: 500;
+  font-family: cursive;
+}
+
+.register-brand h1 span {
+  font-size: 23px;
+}
+
+.register-brand p {
+  color: #242044;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* MAIN CONTENT */
+
+.register-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  column-gap: 25px;
+  margin-top: 25px;
+}
+
+.register-heading {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-heading h2 {
+  color: #242044;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.register-heading h3 {
+  color: #292344;
+  font-size: 31px;
+  line-height: 1.3;
+}
+
+/* GLUCOSE METER */
+
+.register-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 270px;
+}
+
+.glucose-meter {
+  width: 255px;
+  height: 235px;
+  padding: 18px;
+  border-radius: 55px;
+  background: linear-gradient(
+    140deg,
+    #aaa5ed,
+    #6665cf,
+    #4949b6
+  );
+  transform: rotate(-7deg);
+  box-shadow: 0 15px 25px rgba(80, 76, 176, 0.2);
+}
+
+.meter-inner {
+  width: 100%;
+  height: 100%;
+  background: #fafaf5;
+  border-radius: 38px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.meter-heart {
+  color: #d88ebc;
+  font-size: 20px;
+}
+
+.meter-inner h1 {
+  font-size: 49px;
+  color: #080817;
+  line-height: 1;
+}
+
+.meter-inner h3 {
+  font-size: 20px;
+  color: #080817;
+}
+
+.meter-inner p {
+  color: #66617a;
+  font-size: 12px;
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+.glucose-decoration {
+  position: absolute;
+  color: #7771c9;
+  font-size: 35px;
+}
+
+.heart-one {
+  top: 5px;
+  left: 15px;
+}
+
+.heart-two {
+  top: 35px;
+  right: 10px;
+}
+
+/* FEATURES */
+
+.register-features {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-left: 10px;
+}
+
+.register-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #34305b;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.register-feature span {
+  color: #7770cb;
+  font-size: 23px;
+}
+
+/* FOOTER */
+
+.register-left-footer {
+  width: 100%;
+  min-height: 45px;
+  background: linear-gradient(90deg, #7770c9, #a69ae7);
+  display: flex;
+  align-items: center;
+  padding-left: 25px;
+  color: white;
+  font-family: cursive;
+  font-size: 17px;
+  border-radius: 0 30px 0 0;
+}
+
+/* RIGHT SECTION */
+
+.register-right {
+  width: 47%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 40px;
+  background: #f5f3fc;
+}
+
+/* REGISTER CARD */
+
+.register-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 35px 40px;
+  background: #fff;
+  border-radius: 35px;
+  box-shadow: 0 12px 40px rgba(85, 72, 151, 0.07);
+  text-align: center;
+}
+
+.register-card-heart {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 17px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #514fc3, #7771e0);
+  color: white;
+  font-size: 34px;
+  clip-path: polygon(
+    50% 0%, 90% 12%, 100% 55%,
+    75% 90%, 50% 100%, 25% 90%,
+    0% 55%, 10% 12%
+  );
+}
+
+.register-card h2 {
+  color: #11101e;
+  font-size: 29px;
+  margin-bottom: 8px;
+}
+
+.register-subtitle {
+  color: #858093;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* INPUT FIELDS */
+
+.register-form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.register-form-group label {
+  display: block;
+  color: #454052;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.register-input-box {
+  height: 51px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  border: 1px solid #dedbea;
+  border-radius: 25px;
+  background: #fff;
+  transition: 0.3s;
+}
+
+.register-input-box:focus-within {
+  border-color: #7770ce;
+  box-shadow: 0 0 0 3px rgba(119, 112, 206, 0.1);
+}
+
+.register-input-box span {
+  color: #7770bd;
+  font-size: 17px;
+}
+
+.register-input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #302b40;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.register-input-box input::placeholder {
+  color: #aaa6b5;
+}
+
+/* REGISTER BUTTON */
+
+.register-submit {
+  width: 100%;
+  padding: 15px;
+  margin-top: 9px;
+  border: none;
+  border-radius: 28px;
+  background: linear-gradient(100deg, #6258c5, #8174d9);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(102, 82, 189, 0.25);
+}
+
+.register-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* LOGIN LINK */
+
+.register-login-link {
+  color: #858093;
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+.register-login-link a {
+  color: #6e60c5;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-security {
+  color: #aaa5b6;
+  font-size: 11px;
+  margin-top: 20px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .register-left {
+    padding: 35px 25px;
+  }
+
+  .register-right {
+    padding: 25px 20px;
+  }
+
+  .register-heading h3 {
+    font-size: 25px;
+  }
+
+  .glucose-meter {
+    width: 210px;
+    height: 200px;
+  }
+
+  .register-card {
+    padding: 30px 25px;
+  }
+
+  .register-content {
+    grid-template-columns: 1fr;
+  }
+
+  .register-features {
+    display: none;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .register-page {
+    display: block;
+  }
+
+  .register-left {
+    display: none;
+  }
+
+  .register-right {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 15px;
+  }
+
+  .register-card {
+    max-width: 450px;
+    padding: 30px 23px;
+  }
+
+  .register-card h2 {
+    font-size: 26px;
+  }
+}
